@@ -1,14 +1,19 @@
 # PK Salary Tax
 
 [![CI](https://github.com/sheharyarr-ahmed/pk-salary-tax-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/sheharyarr-ahmed/pk-salary-tax-mcp/actions/workflows/ci.yml)
+[![Claude directory: listed](https://img.shields.io/badge/Claude_directory-listed-0f766e)](https://claude.ai/directory/connectors/pk-salary-tax)
 
 A connector for Claude that calculates Pakistan income tax for salaried individuals for Tax Year 2027 (1 July 2026 to 30 June 2027), and lists the salary tax slabs.
+
+**Accepted and listed in the [Claude directory](https://claude.ai/directory/connectors/pk-salary-tax)** as a Community connector, December 2026.
 
 Documentation: https://pk-salary-tax-mcp.vercel.app/index.html
 
 ## Connect it
 
-In Claude, go to Customize, Connectors, Add, Add custom connector, and paste:
+Open the [directory listing](https://claude.ai/directory/connectors/pk-salary-tax) and add it from there.
+
+Or add it by URL. In Claude, go to Customize, Connectors, Add, Add custom connector, and paste:
 
 ```text
 https://pk-salary-tax-mcp.vercel.app/mcp
